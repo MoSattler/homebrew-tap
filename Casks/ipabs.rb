@@ -2,8 +2,8 @@
 # writes this cask into MoSattler/homebrew-tap for every release, with the
 # version and checksum filled in. Change it there, not in the tap.
 cask "ipabs" do
-  version "0.9.0"
-  sha256 "e182396a35d487c37bc95fb9da17563d02a28e3b8b5324db75c716490316096f"
+  version "0.10.0"
+  sha256 "62796af2cc757f651a68c29a8b3a950beba737868d089f79e6d13ab965e56b96"
 
   url "https://github.com/MoSattler/ipabs/releases/download/v#{version}/macos-arm64-ipabs.dmg"
   name "ipabs"
